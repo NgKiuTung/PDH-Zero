@@ -1,0 +1,19 @@
+{
+  "prior": 0.0413021519780159,
+  "scale": 0.6000000238418579,
+  "cal_base": 0.043342240154743195,
+  "cal": 0.04274571314454079,
+  "train": 5944,
+  "validation": 1972,
+  "weights": {
+    "rank181.pt": "6807a0e24e90c66ee63a6236473aa572ef80199e404b408c35daca6466a33d74",
+    "rank182.pt": "f1677ac1b7560b08d742dccbe3fc7e0e446946951a687e9cf9bc09ac8186f4d2",
+    "rank183.pt": "a395ae8e81c32f2c4171f1a53f3d4f3753816c79460ef5e0a830174efdf10bd7",
+    "rank184.pt": "7cd1ea1d0a644dc0f506efda858d765ab7c926cfb02618aefd5691fe248487c9",
+    "rank185.pt": "80df84ac792e30e45c76a7fa9f88ee39060e573b02213cbfbd38e12d81457dde"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "code": "73630fddfc6f651b97088086472e5fce9c10bf17cffe241fd75e1985b221d1ac",
+  "decision": "aada333dbe56e1732151f4a84370427c67d6e91930c0f4bf65dd7b2ed856bda9",
+  "plan": "486633e5ff5899abc1f4f424acc208d818018c3461842b0b038bc8bced627fdd"
+}
