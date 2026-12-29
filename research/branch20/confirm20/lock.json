@@ -1,0 +1,53 @@
+{
+  "weights": {
+    "direct-201.pt": "e21afad9d6f64c507daebc40b4a12c587fe6634ecb099e09387adf0ecec8819d",
+    "direct-202.pt": "d6459bfa96159667e4dd61abe5b2ad5255c47a769cd29cd35f3d5eba45fa02fd",
+    "direct-203.pt": "37a30a6cef7d59e1df69b26ea5b2678d57b6e9b3cb0c3410593a6f0b4b1887ca",
+    "direct-204.pt": "98882ac662513a8db48a8b352271bd3a45de10b39ba639ce8caa8969c430a4c6",
+    "direct-205.pt": "995c25ebdfa855fa4537f3fec55f72184bbd3727c1e18d6299e0db2b6ffd2f39",
+    "severity-201.pt": "a296f2edf7750fd9b64e06b2da0b0c5170260b7f486c5cf4b49312e603ecd27d",
+    "severity-202.pt": "a7bde8754bd8ae7f1903f701a4de900da125c1d7b89c8f13571fc4743643fe7a",
+    "severity-203.pt": "41670e9ec4d4da1a0ff50fd50cd55ee187ffd6af983be325f34f87a20bb26799",
+    "severity-204.pt": "38080fa088a91ff2523a83bc9b309bbcf0321963c063b9e7f8487ffe09467ad0",
+    "severity-205.pt": "9d7d72feb2acee9545b726613b08f18ae3a96a52001600043c61371664bfefaa",
+    "unique_high-201.pt": "a9c1ac918b9e4a9cdc4e60bef1f16ac91438af871ca875ea973d5ff3017a531d",
+    "unique_high-202.pt": "808deec4ebfe32f561756f4ead42dd4558d3edd0b9a58761a3da537576bb22f7",
+    "unique_high-203.pt": "e00ca0dd8858876dcbe97380e0d76fdcfc0769079eba923e31045e565308709a",
+    "unique_high-204.pt": "aca220cefdd88eb23d97305efddb6cb5ca267848989ea05b16392996886cee06",
+    "unique_high-205.pt": "96a0e241ff5ab4dda00b56a96cd0cf9a30f87b00361314a30d65c7d8f0fc5584"
+  },
+  "meta": {
+    "direct": {
+      "prior": 0.05662640556693077,
+      "scale": 0.75,
+      "events": 1369,
+      "cal_base": 0.0513211190700531,
+      "cal": 0.05092058330774307
+    },
+    "severity": {
+      "prior": 5.021914005279541,
+      "scale": 0.0,
+      "events": 1369,
+      "cal_base": 5.521872043609619,
+      "cal": 5.521872043609619
+    },
+    "unique_high": {
+      "prior": 0.012326274067163467,
+      "scale": 0.949999988079071,
+      "events": 298,
+      "cal_base": 0.012022290378808975,
+      "cal": 0.011786328628659248
+    }
+  },
+  "train": 12088,
+  "cal": 1972,
+  "test": 4096,
+  "threshold": 0.014833654277026653,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "decision": "cd7378b2a5e053ae8ef412faca1a45f490822b105451eec30099be38ade8efbf",
+  "code": "2253d0366f04e0079dbdf61df4d931949039faf0c79514a6307fdc020945a0c4",
+  "analysis": "ebcab8a576f6dedf58e01a05a03b19ca127ad2393e1ead6e8097d39af1e049d2",
+  "eligible": 673,
+  "pre": 939,
+  "parent": "e6786256c3a1b296ff32a1891a19931606aee54d676b319dc0d83e2eb617aff9"
+}

@@ -1,0 +1,116 @@
+{
+  "cost": {
+    "separate_minus_pooled_mse": 0.0013884428338672527,
+    "ci": [
+      0.00014588716945286115,
+      0.002701703859967651
+    ],
+    "different": 178,
+    "correct": 89,
+    "ties": 0
+  },
+  "high": {
+    "separate_minus_pooled_mse": 5.643404110709831e-05,
+    "ci": [
+      5.4602011809773645e-06,
+      0.00011766190642957549
+    ],
+    "different": 98,
+    "correct": 48,
+    "ties": 0
+  },
+  "feed": {
+    "separate_minus_pooled_mse": -0.00014529714023320226,
+    "ci": [
+      -0.000262227257076666,
+      -3.244836369138897e-05
+    ],
+    "different": 321,
+    "correct": 195,
+    "ties": 0
+  },
+  "main512": {
+    "feed_at_principal_change": 1,
+    "principal_change": 21,
+    "principal_delta_when_feed_diff": -4.0,
+    "principal_delta_when_feed_same": 13.0,
+    "high_at_risk": 8,
+    "high_lost": 1
+  },
+  "cost512": {
+    "feed_at_principal_change": 6,
+    "principal_change": 19,
+    "principal_delta_when_feed_diff": 0.0,
+    "principal_delta_when_feed_same": -16.0,
+    "high_at_risk": 6,
+    "high_lost": 1
+  },
+  "b19512": {
+    "feed_at_principal_change": 10,
+    "principal_change": 29,
+    "principal_delta_when_feed_diff": -8.0,
+    "principal_delta_when_feed_same": -8.0,
+    "high_at_risk": 18,
+    "high_lost": 8
+  },
+  "cost_vs_b19512": {
+    "3": [
+      0.0,
+      [
+        -1.5625,
+        1.5869140625
+      ]
+    ],
+    "22": [
+      6.0,
+      [
+        -0.0732421875,
+        0.3662109375
+      ]
+    ],
+    "20": [
+      71.0,
+      [
+        -1.8310546875,
+        5.615844726562491
+      ]
+    ],
+    "8": [
+      10.0,
+      [
+        -0.1708984375,
+        0.6591796875
+      ]
+    ]
+  },
+  "cost_vs_main512": {
+    "3": [
+      -25.0,
+      [
+        -2.001953125,
+        0.732421875
+      ]
+    ],
+    "22": [
+      1.0,
+      [
+        -0.146484375,
+        0.2197265625
+      ]
+    ],
+    "20": [
+      20.0,
+      [
+        -2.9541015625,
+        4.3212890625
+      ]
+    ],
+    "8": [
+      -8.0,
+      [
+        -0.5126953125,
+        0.1220703125
+      ]
+    ]
+  }
+}

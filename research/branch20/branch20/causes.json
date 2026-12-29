@@ -1,0 +1,98 @@
+{
+  "base": {
+    "discard_multi": 51,
+    "kong_draw_liability": 0,
+    "ordinary_discard": 1157,
+    "rob_kong": 0,
+    "twelve_grounded_liability": 54,
+    "current_discard": 26,
+    "later_or_other": 1236,
+    "immediate_claimant_principal": 42,
+    "immediate_claimant_share": 0,
+    "claimant_won": 4
+  },
+  "main512": {
+    "discard_multi": 0,
+    "kong_draw_liability": 0,
+    "ordinary_discard": 9,
+    "rob_kong": 0,
+    "twelve_grounded_liability": 0,
+    "current_discard": -7,
+    "later_or_other": 16,
+    "immediate_claimant_principal": 0,
+    "immediate_claimant_share": 0,
+    "claimant_won": 0
+  },
+  "cost512": {
+    "discard_multi": -8,
+    "kong_draw_liability": 0,
+    "ordinary_discard": -8,
+    "rob_kong": 0,
+    "twelve_grounded_liability": 0,
+    "current_discard": 4,
+    "later_or_other": -20,
+    "immediate_claimant_principal": 0,
+    "immediate_claimant_share": 0,
+    "claimant_won": 0
+  },
+  "ref19512": {
+    "discard_multi": 0,
+    "kong_draw_liability": 0,
+    "ordinary_discard": -16,
+    "rob_kong": 0,
+    "twelve_grounded_liability": 0,
+    "current_discard": -14,
+    "later_or_other": -2,
+    "immediate_claimant_principal": -12,
+    "immediate_claimant_share": 0,
+    "claimant_won": -2
+  },
+  "nohigh512": {
+    "discard_multi": 0,
+    "kong_draw_liability": 0,
+    "ordinary_discard": -4,
+    "rob_kong": 0,
+    "twelve_grounded_liability": 0,
+    "current_discard": -7,
+    "later_or_other": 3,
+    "immediate_claimant_principal": 0,
+    "immediate_claimant_share": 0,
+    "claimant_won": 0
+  },
+  "online": {
+    "discard_multi": 0,
+    "kong_draw_liability": 0,
+    "ordinary_discard": 16,
+    "rob_kong": 0,
+    "twelve_grounded_liability": 0,
+    "current_discard": -3,
+    "later_or_other": 19,
+    "immediate_claimant_principal": 0,
+    "immediate_claimant_share": 0,
+    "claimant_won": 0
+  },
+  "raw512": {
+    "discard_multi": 0,
+    "kong_draw_liability": 0,
+    "ordinary_discard": -4,
+    "rob_kong": 0,
+    "twelve_grounded_liability": 0,
+    "current_discard": 0,
+    "later_or_other": -4,
+    "immediate_claimant_principal": 0,
+    "immediate_claimant_share": 0,
+    "claimant_won": 0
+  },
+  "main256": {
+    "discard_multi": 0,
+    "kong_draw_liability": 0,
+    "ordinary_discard": 1,
+    "rob_kong": 0,
+    "twelve_grounded_liability": 0,
+    "current_discard": -7,
+    "later_or_other": 8,
+    "immediate_claimant_principal": 0,
+    "immediate_claimant_share": 0,
+    "claimant_won": 0
+  }
+}
