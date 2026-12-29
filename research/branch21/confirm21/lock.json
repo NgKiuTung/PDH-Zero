@@ -1,0 +1,21 @@
+{
+  "parent": "b5d6491a16a0de6b8b9864ef2d9e09ba394a55a8dea71a24ca1fbf8cb4e3a456",
+  "decision": "ccc1c3c9a2648a257a9a21755d9cd469654f28294fdc18e346c7333f21f05680",
+  "strata": [
+    [
+      156,
+      102,
+      64
+    ],
+    [
+      165,
+      98,
+      64
+    ]
+  ],
+  "code": {
+    "confirm21.py": "b1d2e6c4b688317fcb0a92dd2dab3736a6cfaf0719574742196f990eb70b09d8",
+    "reaudit21.py": "5217cc3834c784875a627588335428a5576ca60af8903590e6fe3867cf82bc61",
+    "recheck21.py": "2bfc722dd1634d2f6d518f44f494d36e0147fa3182de12bc1dc714676f8ad658"
+  }
+}

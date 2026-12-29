@@ -1,0 +1,86 @@
+{
+  "b19": {
+    "histories": 128,
+    "later_feed_1_2": 7,
+    "later_feed_3plus": 2,
+    "later_feed_winner": -1,
+    "future_discards": 44,
+    "later_principal_if_current_feed_changes": 16,
+    "later_principal_if_current_feed_same": 36,
+    "later_principal_by_world": [
+      5,
+      29,
+      18
+    ],
+    "net_high_by_world": [
+      -2,
+      -1,
+      -1
+    ],
+    "changes_of_later_principal": 26,
+    "changes_of_both": 8
+  },
+  "b20": {
+    "histories": 128,
+    "later_feed_1_2": 10,
+    "later_feed_3plus": -1,
+    "later_feed_winner": 0,
+    "future_discards": 42,
+    "later_principal_if_current_feed_changes": 4,
+    "later_principal_if_current_feed_same": 0,
+    "later_principal_by_world": [
+      8,
+      1,
+      -5
+    ],
+    "net_high_by_world": [
+      0,
+      0,
+      0
+    ],
+    "changes_of_later_principal": 9,
+    "changes_of_both": 1
+  },
+  "b21": {
+    "histories": 128,
+    "later_feed_1_2": 4,
+    "later_feed_3plus": -8,
+    "later_feed_winner": 0,
+    "future_discards": 39,
+    "later_principal_if_current_feed_changes": -4,
+    "later_principal_if_current_feed_same": 9,
+    "later_principal_by_world": [
+      8,
+      -2,
+      -1
+    ],
+    "net_high_by_world": [
+      0,
+      0,
+      -1
+    ],
+    "changes_of_later_principal": 12,
+    "changes_of_both": 2
+  },
+  "online": {
+    "histories": 200,
+    "later_feed_1_2": 7,
+    "later_feed_3plus": -12,
+    "later_feed_winner": 0,
+    "future_discards": 25,
+    "later_principal_if_current_feed_changes": -8,
+    "later_principal_if_current_feed_same": -3,
+    "later_principal_by_world": [
+      4,
+      -6,
+      -9
+    ],
+    "net_high_by_world": [
+      0,
+      0,
+      -1
+    ],
+    "changes_of_later_principal": 18,
+    "changes_of_both": 3
+  }
+}

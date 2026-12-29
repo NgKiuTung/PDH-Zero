@@ -1,0 +1,129 @@
+{
+  "b19": {
+    "histories": 128,
+    "later_feed_1_2": -2,
+    "later_feed_3plus": -11,
+    "later_feed_winner": 1,
+    "future_discards": -3,
+    "later_principal_if_current_feed_changes": 7,
+    "later_principal_if_current_feed_same": -3,
+    "later_principal_by_world": [
+      -5,
+      9,
+      0
+    ],
+    "net_high_by_world": [
+      -3,
+      0,
+      1
+    ],
+    "changes_of_later_principal": 16,
+    "changes_of_both": 1
+  },
+  "b20": {
+    "histories": 128,
+    "later_feed_1_2": -4,
+    "later_feed_3plus": -7,
+    "later_feed_winner": 0,
+    "future_discards": -20,
+    "later_principal_if_current_feed_changes": 4,
+    "later_principal_if_current_feed_same": -27,
+    "later_principal_by_world": [
+      -4,
+      -4,
+      -15
+    ],
+    "net_high_by_world": [
+      0,
+      0,
+      0
+    ],
+    "changes_of_later_principal": 12,
+    "changes_of_both": 2
+  },
+  "b21": {
+    "histories": 128,
+    "later_feed_1_2": 2,
+    "later_feed_3plus": -5,
+    "later_feed_winner": 0,
+    "future_discards": -23,
+    "later_principal_if_current_feed_changes": 0,
+    "later_principal_if_current_feed_same": -40,
+    "later_principal_by_world": [
+      -16,
+      -16,
+      -8
+    ],
+    "net_high_by_world": [
+      -1,
+      -2,
+      1
+    ],
+    "changes_of_later_principal": 12,
+    "changes_of_both": 0
+  },
+  "online": {
+    "histories": 226,
+    "later_feed_1_2": -5,
+    "later_feed_3plus": -2,
+    "later_feed_winner": 0,
+    "future_discards": -31,
+    "later_principal_if_current_feed_changes": 0,
+    "later_principal_if_current_feed_same": -47,
+    "later_principal_by_world": [
+      -20,
+      -5,
+      -22
+    ],
+    "net_high_by_world": [
+      -1,
+      -2,
+      0
+    ],
+    "changes_of_later_principal": 24,
+    "changes_of_both": 1
+  },
+  "second_only": {
+    "histories": 2048,
+    "later_feed_1_2": -2,
+    "later_feed_3plus": -2,
+    "later_feed_winner": 0,
+    "future_discards": 11,
+    "later_principal_if_current_feed_changes": 0,
+    "later_principal_if_current_feed_same": 12,
+    "later_principal_by_world": [
+      4,
+      12,
+      -4
+    ],
+    "net_high_by_world": [
+      1,
+      0,
+      0
+    ],
+    "changes_of_later_principal": 5,
+    "changes_of_both": 0
+  },
+  "second_after_first": {
+    "histories": 128,
+    "later_feed_1_2": 0,
+    "later_feed_3plus": 0,
+    "later_feed_winner": 0,
+    "future_discards": -2,
+    "later_principal_if_current_feed_changes": 0,
+    "later_principal_if_current_feed_same": 0,
+    "later_principal_by_world": [
+      0,
+      0,
+      0
+    ],
+    "net_high_by_world": [
+      0,
+      0,
+      0
+    ],
+    "changes_of_later_principal": 0,
+    "changes_of_both": 0
+  },
+  "nonzero_interactions": 9
+}

@@ -1,0 +1,53 @@
+from labels21 import *
+D=here/"confirm21"
+from pdh_v2.training.wall_registry import exposed_walls
+from pdh_v2.replay import HandTranscript,replay_hand
+from audit6 import measure
+def inspect(proof):
+    folder=D/'test'/str(proof['shard'])
+    p=folder/'hands.jsonl.gz'
+    assert digest(p)==proof['sha'] and digest(folder/'nodes.json')==proof['nodes']
+    keys=set();extra=set();ys=[]
+    with gzip.open(p) as stream:
+        for n in read_json(folder/'nodes.json')['roots']:
+            full=list(range(136));random.Random(n['seed']).shuffle(full)
+            prefix=None;group=[]
+            for world,k in enumerate(n['keys']):
+                wall=permute(full,n['front'],n['back'],k) if world else tuple(full)
+                assert sorted(wall)==list(range(136))
+                keys.add(wall_fingerprint(wall))
+                quartet=[]
+                for j in range(2):
+                    h=json.loads(next(stream));t=h['transcript']
+                    assert t['dealer']==0 and tuple(t['wall'])==wall and h['audit']['session_seed']==k
+                    acts=t['actions'];s=n['step'];seat=n['seat']
+                    if prefix is None:prefix=acts[:s]
+                    assert acts[:s]==prefix and acts[s]['player']==seat and acts[s]['kind']=='DISCARD'
+                    assert acts[s]['tiles'][0]//4==np.argmax(n['actions'][j][7:41])
+                    replay_hand(HandTranscript.from_json(json.dumps(t).encode()))
+                    extra.update(wall_fingerprint(w) for _,w in exposed_walls(t,h['audit']))
+                    row=measure(h,seat,n)+train7.income(h,seat)
+                    assert sum(h['receipt'])==0 and row[6]==h['receipt'][seat] and row[0]==sum(row[20:22])
+                    row+=times(h,n,row[3])
+
+                    quartet.append(row)
+                group.append(quartet)
+            ys.append(group)
+        assert not stream.read()
+    assert keys==set(proof['keys'])
+    return keys|extra,ys
+def main():
+    lock=read_json(D/'lock.json')
+    assert all(digest(here/f)==v for f,v in lock['code'].items())
+    assert lock['decision']==digest(D/'decision.npz')
+    assert read_json(D/'plan.json')['code']==digest(here/'repeat21.py')
+    proofs=read_json(D/'complete.json')['shards']
+    walls=set();values=[]
+    with ProcessPoolExecutor(5,mp_context=multiprocessing.get_context('spawn')) as pool:
+        for hashes,ys in pool.map(inspect,proofs):
+            walls.update(hashes);values.extend(ys)
+    y=np.array(values);assert y.shape==(2048,3,2,30)
+    np.save(D/'y.npy',y)
+    atomic_json(D/'audit.json',dict(auditor=digest(Path(__file__)),sha=digest(D/'y.npy'),replayed=12288,exposures=sorted(walls)))
+    print('PASS',y.shape)
+if __name__=='__main__':main()

@@ -1,3 +1,10 @@
+# PDH-Zero · Branch21
+
+[实验报告](research/branch21/Branch21.md) · [文献与预设](research/branch21/literature21.md) · [独立复核](research/branch21/confirm21/effects.json)
+
+两批共 4096 个中盘历史，采用同墙反事实续局与分时段责任预测。未证实后续本金稳定下降，保留 RC4.1。
+
+依次解压 Branch18 完整包、Branch19 和 Branch20 增量包，再将 [Branch21 增量包](https://github.com/NgKiuTung/PDH-Zero/releases/tag/experiment-branch21) 解压至同一目录，运行 python -B verify21.py。增量包 SHA-256 为 128796460234e71ec1adb96059a15c15f271fc676f6ab4dd5f0ad363bf484d1c。请保留原始换行。
 # PDH-Zero · Branch20
 
 [实验报告](research/branch20/Branch20.md) · [文献](research/branch20/literature20.md) · [独立复核](research/branch20/confirm20/effects.json)
@@ -24,5 +31,6 @@
 
 源码目录供浏览。复核请将 Release 中的 PDH-Branch18-Local.zip 解压到空目录，按报告执行。包含训练依赖、冻结权重、牌谱和实验输出。history-delta.zip 只作历史归档，按版本保存 Branch8 至 17 的成员清单及相对完整包不同的文件。以各版本目录下同名文件优先，其余按清单从完整包取出。可还原文件内容，重新压缩后的 ZIP 字节可能不同。旧版弃用方法仅留档，Branch18 未使用岭回归。
 下载 Release 中的 PDH18.part00 至 PDH18.part31 及 join18.py 到同一个空目录，执行 python join18.py 即可合并并自动校验完整 ZIP。也可用 gh release download experiment-branch18 -R NgKiuTung/PDH-Zero 下载全部附件。
+
 
 
